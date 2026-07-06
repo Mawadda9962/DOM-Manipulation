@@ -1,0 +1,60 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#ebd2d2;
+    display:flex;
+    justify-content:center;
+    padding-top:40px;
+}
+
+.app{
+    width:700px;
+    background:rgb(187, 110, 110);
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgb(224, 199, 199);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.input-section{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+input{
+    flex:1;
+    padding:10px;
+}
+
+button{
+    padding:10px;
+    cursor:pointer;
+}
+
+.cart-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border:1px solid #ca7d7d;
+    padding:10px;
+    margin-top:10px;
+}
+
+.actions button{
+    margin-left:5px;
+}
+
+#totalDisplay{
+    margin-top:20px;
+    text-align:right;
+}

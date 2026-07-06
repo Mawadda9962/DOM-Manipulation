@@ -1,0 +1,113 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/* One Main Box */
+.app{
+    width:500px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* Input and Add Button */
+.input-section{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.input-section input{
+    flex:1;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.input-section button{
+    padding:10px 15px;
+    background:#333;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Filter Buttons */
+.filters{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+}
+
+.filters button{
+    flex:1;
+    margin:0 5px;
+    padding:8px;
+    background:#555;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.filters button:first-child{
+    margin-left:0;
+}
+
+.filters button:last-child{
+    margin-right:0;
+}
+
+/* Task Card */
+.task-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:5px;
+    margin-bottom:10px;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.toggle-btn{
+    background:green;
+    color:white;
+    border:none;
+    padding:5px 8px;
+    border-radius:5px;
+    cursor:pointer;
+    margin-right:5px;
+}
+
+.delete-btn{
+    background:red;
+    color:white;
+    border:none;
+    padding:5px 8px;
+    border-radius:5px;
+    cursor:pointer;
+}
